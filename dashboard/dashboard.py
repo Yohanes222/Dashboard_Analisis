@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+import os
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # ==================================================
