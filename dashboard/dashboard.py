@@ -3,6 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # ==================================================
 # KONFIGURASI HALAMAN
 # ==================================================
@@ -15,9 +16,17 @@ st.set_page_config(
 # ==================================================
 # LOAD DATA
 # ==================================================
-monthly_summary = pd.read_csv("monthly_summary.csv")
-top_revenue = pd.read_csv("top_revenue_categories.csv")
-top_orders = pd.read_csv("top_order_categories.csv")
+monthly_summary = pd.read_csv(
+    os.path.join(BASE_DIR, "monthly_summary.csv")
+)
+
+top_order_categories = pd.read_csv(
+    os.path.join(BASE_DIR, "top_order_categories.csv")
+)
+
+top_revenue_categories = pd.read_csv(
+    os.path.join(BASE_DIR, "top_revenue_categories.csv")
+)
 
 # ==================================================
 # HEADER
