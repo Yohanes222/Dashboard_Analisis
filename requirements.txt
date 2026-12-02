@@ -1,5 +1,6 @@
-streamlit==1.42.0
+streamlit
 pandas==2.2.3
 numpy==2.2.2
 matplotlib==3.10.0
-seaborn==0.13.2
+seaborn
+plotly
